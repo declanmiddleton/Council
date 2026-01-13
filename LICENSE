@@ -1,6 +1,10 @@
 MIT License
 
+<<<<<<< HEAD
 Copyright (c) 2026 declanmiddleton
+=======
+Copyright (c) 2026 Council Contributors
+>>>>>>> b6f0243 (Initial commit: Council - Pure Rust penetration testing platform with native GUI)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +23,23 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+<<<<<<< HEAD
+=======
+
+---
+
+IMPORTANT LEGAL NOTICE:
+
+This software is intended for authorized security testing and research purposes
+only. Users are solely responsible for ensuring that their use of this software
+complies with all applicable laws, regulations, and ethical guidelines.
+
+Unauthorized access to computer systems, networks, or data is illegal in most
+jurisdictions. The authors and contributors of this software do not condone or
+encourage any illegal activities and shall not be held liable for any misuse
+of this software.
+
+By using this software, you agree to use it only on systems and networks for
+which you have explicit authorization to test, and you accept full
+responsibility for any consequences of your use.
+>>>>>>> b6f0243 (Initial commit: Council - Pure Rust penetration testing platform with native GUI)

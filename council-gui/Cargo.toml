@@ -1,0 +1,22 @@
+[package]
+name = "council-gui"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "council-gui"
+path = "src/main.rs"
+
+[dependencies]
+council-core = { path = "../council-core" }
+council-engine = { path = "../council-engine" }
+eframe = { workspace = true }
+egui = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+chrono = { workspace = true }
